@@ -1,0 +1,12 @@
+{
+  "name": "sova-backend",
+  "version": "1.0.0",
+  "description": "Учебный backend на Node.js + Express для сайта кофейни SOVA",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
