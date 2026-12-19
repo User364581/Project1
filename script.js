@@ -1,4 +1,4 @@
-// Функция показа/скрытия дополнительного текста на главной странице.
+
 window.toggleMore = function () {
     const moreText = document.getElementById("moreText");
     const showMoreButton = document.getElementById("showMore");
@@ -11,11 +11,10 @@ window.toggleMore = function () {
     showMoreButton.setAttribute("aria-expanded", String(!isVisible));
 };
 
-// JavaScript для сайта кофейни SOVA
+
 
 document.addEventListener("DOMContentLoaded", () => {
-    // 1. Кнопка «Подробнее» — функция вызывается из кнопки в index.html
-    // 2. Динамическое создание карточек
+   
     const projectsList = document.getElementById("projectsList");
 
     if (projectsList) {
@@ -49,7 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // 3. Проверка формы без перезагрузки страницы
+    
     const contactForm = document.getElementById("contactForm");
     const formMessage = document.getElementById("formMessage");
 
